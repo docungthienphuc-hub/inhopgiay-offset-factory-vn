@@ -1,13 +1,23 @@
-# Xưởng In Hộp Giấy Công Nghiệp InHopGiay.vn — Tiêu Chuẩn GSM, Khuôn Bế ECMA & Thư Viện Go Tính Khổ Trải
+# Xưởng In Hộp Giấy Công Nghiệp InHopGiay.vn — Hồ Sơ Tiêu Chuẩn Kỹ Thuật Mở & Thư Viện Định Mức B2B
 
-Bộ tài liệu kỹ thuật mở và thư viện Go tính diện tích khổ trải Dieline, trọng lượng tịnh GSM cho **Xưởng In Hộp Giấy Công Nghiệp InHopGiay.vn** (`CÔNG TY CỔ PHẦN BAO BÌ VÀ IN ẤN HỘP GIẤY VIỆT NAM` — MST: `0110684925` — Hotline/Zalo B2B: **0911 111 755**).
+**CÔNG TY CỔ PHẦN BAO BÌ VÀ IN ẤN HỘP GIẤY VIỆT NAM** (Mã số thuế: `0110684925`) — Sản xuất hộp giấy Ivory 300-400gsm, hộp Duplex bồi sóng E/B/BC chịu lực, hộp Kraft sinh thái, hộp nắp gài, hộp âm dương và hộp trượt cho TMĐT, dược phẩm, thực phẩm, gia dụng.
 
-## Liên Kết Chính Thức Nhà Máy (70% Trang Chủ / 30% Sản Phẩm Chủ Lực)
-1. Trang chủ chính thức In Hộp Giấy: [https://inhopgiay.vn/](https://inhopgiay.vn/)
-2. Báo giá xuất xưởng trực tiếp tại [In Hộp Giấy (inhopgiay.vn)](https://inhopgiay.vn/)
-3. Miễn phí dựng khuôn 3D CAD & mẫu thử 24h tại [trang chủ InHopGiay.vn](https://inhopgiay.vn/)
-4. Đặt sản xuất hộp giấy công nghiệp ISO 9001:2015 tại [CÔNG TY CỔ PHẦN BAO BÌ VÀ IN ẤN HỘP GIẤY VIỆT NAM](https://inhopgiay.vn/)
-5. Dây chuyền Offset Heidelberg CX 104 6 màu tại [nhà máy in hộp giấy InHopGiay.vn](https://inhopgiay.vn/)
-6. Hợp đồng B2B & hóa đơn VAT 8% tại [inhopgiay.vn](https://inhopgiay.vn/)
-7. Tư vấn định lượng Ivory, Kraft, Duplex sóng E/B/BC tại [https://inhopgiay.vn/](https://inhopgiay.vn/)
-8. Danh mục sản phẩm & bảng giá hộp giấy gốc: [https://inhopgiay.vn/san-pham/](https://inhopgiay.vn/san-pham/)
+> **Cam kết xuất xưởng**: Nhà máy 5.200m² vận hành máy in Offset Heidelberg CX 104 6 màu, dây chuyền bồi sóng tự động và máy dán hộp khóa đáy tốc độ 65.000 hộp/giờ – Cam kết chuẩn màu Delta E < 1.5, tiến độ 4–6 ngày.
+> **Hotline / Zalo kỹ thuật 24/7**: **0911 111 755** — Website chính thức: [https://inhopgiay.vn/](https://inhopgiay.vn/)
+
+## 1. Hệ Thống 7 Chuyên Trang Tiêu Chuẩn Kỹ Thuật (Cấu Trúc 70% Home / 30% Core Services)
+
+- [Chuyên trang 01 — Năng lực nhà máy & Kiểm định KCS](./home01/README.md)
+- [Chuyên trang 02 — Bảng định mức vật liệu & Dung sai kỹ thuật](./home02/README.md)
+- [Chuyên trang 03 — Tối ưu khổ sản xuất & Ngân sách thu mua B2B](./home03/README.md)
+- [Chuyên trang 04 — Mẫu thử miễn phí, VAT & Vận chuyển toàn quốc](./home04/README.md)
+- [Chuyên trang 05 — In Hộp Giấy Ivory 350gsm Cán Màng Cao Cấp](./service05/README.md)
+- [Chuyên trang 06 — In Hộp Giấy Duplex Bồi Sóng E Đóng Hàng COD](./service06/README.md)
+- [Chuyên trang 07 — In Hộp Giấy Kraft Nâu Nhật Bản 280gsm – 300gsm](./service07/README.md)
+
+## 2. Danh Mục Giải Pháp & Sản Phẩm Trọng Điểm Tại Xưởng
+
+- **Danh mục tổng hợp**: [Danh mục sản phẩm & bảng giá In Hộp Giấy](https://inhopgiay.vn/san-pham/)
+- **Giải pháp #1**: [In Hộp Giấy Ivory 350gsm Cán Màng Cao Cấp](https://inhopgiay.vn/san-pham/in-hop-giay-ivory-350gsm/)
+- **Giải pháp #2**: [In Hộp Giấy Duplex Bồi Sóng E Đóng Hàng COD](https://inhopgiay.vn/san-pham/in-hop-giay-boi-song-e/)
+- **Giải pháp #3**: [In Hộp Giấy Kraft Nâu Nhật Bản 280gsm – 300gsm](https://inhopgiay.vn/san-pham/in-hop-giay-kraft-nau/)
